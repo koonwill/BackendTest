@@ -1,8 +1,9 @@
 const express = require('express');
-const {createAccount} = require('../controllers/accountController');
+const {createAccount, deleteAccount} = require('../controllers/accountController');
 
 const router = express.Router();
 
-router.route('/create').post(createAccount);
+router.route('/').post(createAccount);
+router.route('/').delete(deleteAccount);
 
 module.exports = router;
